@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+tokenizers
+sentencepiece
+rouge-score
+wandb
+torchvision
+flask
+Pillow
+os
+discord.py
+dotenv
+io
